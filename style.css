@@ -1,0 +1,89 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Roboto", "Arimo", sans-serif;
+  background: #eef0f6;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Parte de arriba: clima actual */
+.actual {
+  position: relative;
+  height: 260px;
+  background: linear-gradient(180deg, #22c7d6 0%, #f7e06b 100%);
+  border-radius: 0 0 28px 28px;
+  color: #fff;
+}
+.actual__ilustracion {
+  position: absolute;
+  left: -10px;
+  top: 10px;
+  width: 58%;
+}
+.actual__datos {
+  position: absolute;
+  right: 16px;
+  top: 18px;
+  width: 55%;
+  text-align: center;
+}
+.fecha { font-size: 0.85rem; text-align: right; }
+.temperatura { font-size: 3.6rem; font-weight: 700; margin-top: 28px; }
+.minmax { font-size: 1rem; font-weight: 500; }
+
+/* Parte de abajo: ciudad, postal y pronóstico */
+.detalle {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 12px;
+  padding: 18px 16px;
+}
+.ciudad { font-size: 0.95rem; color: #3d5a80; margin-bottom: 10px; }
+
+.postal { position: relative; }
+.postal__foto { width: 100%; display: block; }
+.postal__mascota {
+  position: absolute;
+  right: -12px;
+  bottom: -10px;
+  width: 55%;
+}
+
+.personajes {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.personajes img {
+  width: 44%;
+  object-fit: contain;
+}
+
+.pronostico { list-style: none; }
+.dia {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.dia img { width: 34px; height: 34px; object-fit: contain; }
+.dia__nombre { font-family: "Arimo", sans-serif; font-weight: 700; font-size: 1rem; }
+.dia__temp { font-size: 0.95rem; }
+
+/* Un color por día, como en tu boceto */
+.dia--1 { color: #f48fb1; }
+.dia--2 { color: #ffb74d; }
+.dia--3 { color: #7ed957; }
+.dia--4 { color: #4dd0e1; }
+.dia--5 { color: #b39ddb; }

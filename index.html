@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clima Kawaii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <section class="actual">
+      <img class="actual__ilustracion" src="assets/sol-nubes.png" alt="Sol con nubes">
+      <div class="actual__datos">
+        <p class="fecha" id="fecha">Lunes 07 Diciembre, 2026</p>
+        <p class="temperatura" id="temperatura">15° C</p>
+        <p class="minmax" id="minmax">MIN. 9° / MÁX. 21°</p>
+      </div>
+    </section>
+
+    <section class="detalle">
+      <div class="columna-izq">
+        <p class="ciudad">📍 Santiago, Chile</p>
+        <div class="postal">
+          <img class="postal__foto" src="assets/foto-santiago.png" alt="Vista de Santiago">
+          <img class="postal__mascota" src="assets/capibara.png" alt="Capibara kawaii">
+        </div>
+      </div>
+
+      <div class="columna-der">
+        <div class="personajes">
+          <img src="assets/gato-atun.png" alt="Gato con disfraz de atún">
+          <img src="assets/conejo.png" alt="Conejo con copihue">
+        </div>
+
+        <ul class="pronostico" id="pronostico">
+          <li class="dia dia--1">
+            <span class="dia__nombre">Martes</span>
+            <span class="dia__temp">8° / 23°</span>
+            <img src="assets/sol.png" alt="Soleado">
+          </li>
+          <li class="dia dia--2">
+            <span class="dia__nombre">Miércoles</span>
+            <span class="dia__temp">13° / 20°</span>
+            <img src="assets/sol-nube.png" alt="Parcialmente nublado">
+          </li>
+          <li class="dia dia--3">
+            <span class="dia__nombre">Jueves</span>
+            <span class="dia__temp">11° / 25°</span>
+            <img src="assets/sol-nube.png" alt="Parcialmente nublado">
+          </li>
+          <li class="dia dia--4">
+            <span class="dia__nombre">Viernes</span>
+            <span class="dia__temp">9° / 15°</span>
+            <img src="assets/nubes-lluvia.png" alt="Lluvia">
+          </li>
+          <li class="dia dia--5">
+            <span class="dia__nombre">Sábado</span>
+            <span class="dia__temp">10° / 22°</span>
+            <img src="assets/sol.png" alt="Soleado">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
