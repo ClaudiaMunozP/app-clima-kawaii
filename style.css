@@ -18,35 +18,45 @@ body {
 /* Parte de arriba: clima actual */
 .actual {
   position: relative;
-  height: 260px;
+  height: 240px;
   background: linear-gradient(180deg, #22c7d6 0%, #f7e06b 100%);
   border-radius: 0 0 28px 28px;
   color: #fff;
 }
 .actual__ilustracion {
   position: absolute;
-  left: -10px;
-  top: 10px;
-  width: 58%;
+  left: -12px;
+  top: 44px;            /* antes 10px: ahora el sol queda más abajo */
+  width: 46%;
 }
 .actual__datos {
   position: absolute;
   right: 16px;
   top: 18px;
-  width: 55%;
+  width: 56%;
   text-align: center;
 }
 .fecha { font-size: 0.85rem; text-align: right; }
-.temperatura { font-size: 3.6rem; font-weight: 700; margin-top: 28px; }
-.minmax { font-size: 1rem; font-weight: 500; }
+.temperatura {
+  font-size: 4.4rem;    /* antes 3.6rem */
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 34px;
+}
+.minmax {
+  font-size: 1.2rem;    /* antes 1rem */
+  font-weight: 500;
+  margin-top: 8px;
+}
 
 /* Parte de abajo: ciudad, postal y pronóstico */
 .detalle {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 12px;
+  grid-template-columns: 0.9fr 1.3fr;   /* columna derecha más ancha para el texto grande */
+  gap: 10px;
   padding: 18px 16px;
 }
+.columna-der { min-width: 0; }
 .ciudad { font-size: 0.95rem; color: #3d5a80; margin-bottom: 10px; }
 
 .postal { position: relative; }
@@ -62,10 +72,10 @@ body {
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin-bottom: 10px;
+  margin-bottom: 2px;   /* antes 10px: el pronóstico sube */
 }
 .personajes img {
-  width: 44%;
+  width: 40%;
   object-fit: contain;
 }
 
@@ -77,9 +87,9 @@ body {
   gap: 6px;
   margin-bottom: 14px;
 }
-.dia img { width: 34px; height: 34px; object-fit: contain; }
-.dia__nombre { font-family: "Arimo", sans-serif; font-weight: 700; font-size: 1rem; }
-.dia__temp { font-size: 0.95rem; }
+.dia img { width: 36px; height: 36px; object-fit: contain; }
+.dia__nombre { font-family: "Arimo", sans-serif; font-weight: 700; font-size: 1.1rem; }  /* antes 1rem */
+.dia__temp { font-size: 1.05rem; }                                                      /* antes 0.95rem */
 
 /* Un color por día, como en tu boceto */
 .dia--1 { color: #f48fb1; }
